@@ -39,7 +39,7 @@ const styles = {
     color: '#14213d',
   },
   kicker: { margin: 0, letterSpacing: 1.5, fontSize: 12, color: '#5c6b80' },
-  title: { margin: '8px 0 0', fontSize: 40 },
+  title: { margin: '8px 0 0', fontSize: 40 ,color:'red'},
   lead: { color: '#3d4c63', lineHeight: 1.5 },
   list: { listStyle: 'none', padding: 0, margin: '28px 0 0' },
   card: {
